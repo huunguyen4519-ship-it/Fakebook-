@@ -1,0 +1,39 @@
+# General Third-Party Trackers
+google-analytics.com
+connect.facebook.net
+doubleclick.net
+amazon-adsystem.com
+adservice.google.com
+googlesyndication.com
+googletagservices.com
+scorecardresearch.com
+quantserve.com
+crwdcntrl.net
+taboola.com
+outbrain.com
+exelator.com
+rubiconproject.com
+pubmatic.com
+openx.net
+contextweb.com
+adnxs.com
+
+# Facebook Specific Telemetry & Tracking
+# Blocking these kills the "Pixel" and background data reporting
+facebook.com/tr/
+facebook.com/ajax/bz
+facebook.com/ajax/qm/
+facebook.com/ajax/browser_error_reports
+facebook.com/ajax/abtest/
+facebook.com/ajax/nuclide/
+facebook.com/common/referer_frame.php
+graph.facebook.com
+edge-chat.facebook.com
+
+# Facebook "Haste" and WebStorage (Used for tracking session state)
+facebook.com/ajax/haste-response
+facebook.com/ajax/webstorage
+
+# Optional: Block Notifications/Typeahead if you want maximum silence
+# facebook.com/ajax/notifications/
+# facebook.com/ajax/typeahead/

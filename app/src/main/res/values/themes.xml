@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.PrivateFacebook" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Use DayNight parent so the app follows system dark/light -->
+    </style>
+</resources>
