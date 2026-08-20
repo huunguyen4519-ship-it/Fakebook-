@@ -42,5 +42,6 @@ Licensed under the **GNU GPLv3**. This ensures the code remains open, transparen
 
 **Disclaimer**: This is an independent open-source project and is not affiliated with, authorized, maintained, sponsored, or endorsed by Meta Platforms, Inc.
 
+[![Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/theunknownuniverse)
 
 https://unknownuniverse.uk
